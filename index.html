@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Monitoring Pola Kedatangan TBS - Power BI Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">🌴 Palm Oil Analytics</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Tentang</a></li>
+                <li><a href="#analysis">Analisis</a></li>
+                <li><a href="#dashboard">Dashboard</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h1>Sistem Monitoring Pola Kedatangan TBS</h1>
+        <p>Dashboard Berbasis Power BI untuk Optimalisasi Oil Extraction Rate (OER) dalam Industri Kelapa Sawit</p>
+        <a href="#dashboard" class="btn">Lihat Dashboard</a>
+    </section>
+
+    <div class="container">
+        <section class="section" id="about">
+            <h2>Tentang Sistem</h2>
+            <p>
+                Sistem Monitoring Pola Kedatangan Tandan Buah Segar (TBS) dan Korelasi terhadap Oil Extraction Rate (OER) 
+                merupakan solusi inovatif berbasis Power BI Dashboard yang dirancang untuk mengoptimalkan proses produksi 
+                minyak kelapa sawit. Sistem ini mengintegrasikan analisis data throughput buah segar dengan efisiensi 
+                ekstraksi minyak untuk meningkatkan produktivitas pabrik.
+            </p>
+            
+            <h3>Latar Belakang</h3>
+            <p>
+                Produksi minyak sawit melalui pabrik pengolahan TBS merupakan proses kompleks yang sangat dipengaruhi 
+                oleh throughput buah segar dan efisiensi ekstraksi minyak (OER). Studi menunjukkan bahwa pabrik dengan 
+                kapasitas teoritis 60 ton/jam sering hanya mencapai 52 ton/jam (86,7%) akibat kendala operasional dan 
+                ketidakteraturan pasokan TBS dari kebun.
+            </p>
+
+            <div class="highlight-box">
+                <h4>Faktor-Faktor Kunci yang Mempengaruhi OER:</h4>
+                <p>
+                    ✓ Kualitas buah dan waktu antrean TBS di pabrik<br>
+                    ✓ Metode panen dan kondisi transportasi<br>
+                    ✓ Efisiensi proses sterilisasi, threshing, dan pressing<br>
+                    ✓ Waktu tunggu TBS (optimal < 24 jam untuk menghindari peningkatan FFA)
+                </p>
+            </div>
+        </section>
+
+        <section class="section" id="analysis">
+            <h2>Analisis Data</h2>
+            
+            <h3>Pola Siklus Mingguan TBS</h3>
+            <p>
+                Berdasarkan analisis dashboard, kedatangan TBS mengikuti pola mingguan yang konsisten. 
+                Volume tinggi terjadi di awal minggu (Senin-Rabu), menurun pertengahan minggu, dan terendah di akhir pekan.
+            </p>
+
+            <h3>Dampak terhadap OER</h3>
+            <p>
+                Volume TBS yang stabil (40-55 ton/jam) menghasilkan OER optimal (21-23%). Lonjakan atau penurunan drastis 
+                menyebabkan fluktuasi OER hingga 2-3 poin persentase. Penumpukan TBS meningkatkan waktu antrean yang 
+                berpotensi meningkatkan FFA dan menurunkan kualitas minyak.
+            </p>
+
+            <h3>Rekomendasi</h3>
+            <p>
+                Optimalisasi penjadwalan berdasarkan pola mingguan dan koordinasi dengan kebun untuk meratakan pasokan 
+                dapat meningkatkan OER rata-rata hingga 1.5-2%.
+            </p>
+        </section>
+
+        <section class="dashboard-container" id="dashboard">
+            <h2>📊 Power BI Dashboard Interaktif</h2>
+            <p style="text-align: center; margin-bottom: 1.5rem; color: #4a5568;">
+                Explore data throughput TBS dan OER secara real-time dengan visualisasi KPI Cards, Shape Maps, dan Decomposition Tree
+            </p>
+            <iframe 
+                class="powerbi-frame"
+                title="Tugas akhir Power BI (1)" 
+                width="1140" 
+                height="541.25" 
+                src="https://app.powerbi.com/reportEmbed?reportId=5f7737a0-10be-47d2-a25c-fcd62148a8c3&autoAuth=true&ctid=fedd5298-8e66-45f1-b321-fd38ad0ff722" 
+                frameborder="0" 
+                allowFullScreen="true">
+            </iframe>
+        </section>
+
+        <section class="section">
+            <h2>Tim Pengembang</h2>
+            <div class="team-container">
+                <div class="team-card">
+                    <img src="image/team-1.jpeg" alt="Team Member 1">
+                    <h3>Intan Zabrina</h3>
+                    <p class="nim">NIM: F3401241053</p>
+                    <p class="role">Data Analyst</p>
+                </div>
+                <div class="team-card">
+                    <img src="image/team-2.jpeg" alt="Team Member 2">
+                    <h3>Tania Nazwa N.</h3>
+                    <p class="nim">NIM: F3401241052</p>
+                    <p class="role">Power BI Developer</p>
+                </div>
+                <div class="team-card">
+                    <img src="image/team-3.jpeg" alt="Team Member 3">
+                    <h3>Khadijah Indah Fitriani</h3>
+                    <p class="nim">NIM: F3401241085</p>
+                    <p class="role">Web Developer</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2024 Sistem Monitoring TBS & OER | Kelompok 16 - Tugas Akhir TIK</p>
+        <p style="margin-top: 1rem; font-size: 0.9rem;">
+            <strong>Tim Pengembang:</strong><br>
+            Intan Zabrina (NIM: F3401241053) • Tania Nazwa N. (NIM: F3401241052) • Khadijah Indah Fitriani (NIM: F3401241085)
+        </p>
+        <p style="margin-top: 0.5rem;">Powered by Power BI Dashboard Analytics</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+});
+</script>
